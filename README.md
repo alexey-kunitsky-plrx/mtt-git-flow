@@ -8,6 +8,12 @@ branch naming, where to branch off, QA via `stage`, releases `release/{year}.{we
 Run from your project root:
 
 ```bash
+npx skills add alexey-kunitsky-plrx/mtt-git-flow
+```
+
+Or via SSH (requires an SSH key added to GitHub):
+
+```bash
 npx skills add git@github.com:alexey-kunitsky-plrx/mtt-git-flow.git
 ```
 
